@@ -180,7 +180,8 @@ retail-demand-forecasting/
 └── data/             Dataset instructions (the full dataset is on Kaggle)
 ```
 
-The final presentation is available here: [Presentation (PDF, Turkish)](presentation/Perakende_Talep_Tahmini_Stok_Riskinden_Tahmin_Modeline.pdf)
+The final presentation is available here: 
+[Presentation (PDF, Turkish)][Presentation (PDF, Turkish)](presentation/capstone_presentation_tr.pdf)
 
 ## How to Run
 
